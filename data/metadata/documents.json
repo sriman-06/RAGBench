@@ -1,0 +1,2403 @@
+[
+    {
+        "filename": "1908_10084.pdf",
+        "title_candidate": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        "pages": 11,
+        "characters": 44197,
+        "sha256": "92366d22fc0521350d6cbe0ad72bcee754f90e88181d7b4a8e2adb1e7e594fec",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3847
+            },
+            {
+                "page_number": 2,
+                "characters": 4663
+            },
+            {
+                "page_number": 3,
+                "characters": 3153
+            },
+            {
+                "page_number": 4,
+                "characters": 4365
+            },
+            {
+                "page_number": 5,
+                "characters": 4485
+            },
+            {
+                "page_number": 6,
+                "characters": 4010
+            },
+            {
+                "page_number": 7,
+                "characters": 4260
+            },
+            {
+                "page_number": 8,
+                "characters": 4196
+            },
+            {
+                "page_number": 9,
+                "characters": 5070
+            },
+            {
+                "page_number": 10,
+                "characters": 5014
+            },
+            {
+                "page_number": 11,
+                "characters": 1124
+            }
+        ],
+        "document_id": "DOC_001"
+    },
+    {
+        "filename": "2104_08821.pdf",
+        "title_candidate": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+        "pages": 17,
+        "characters": 69062,
+        "sha256": "964f6eaf602bcded15e77ea846355a2174887f90e862d501dd4cb3229853877f",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4224
+            },
+            {
+                "page_number": 2,
+                "characters": 4307
+            },
+            {
+                "page_number": 3,
+                "characters": 4060
+            },
+            {
+                "page_number": 4,
+                "characters": 4412
+            },
+            {
+                "page_number": 5,
+                "characters": 4585
+            },
+            {
+                "page_number": 6,
+                "characters": 4234
+            },
+            {
+                "page_number": 7,
+                "characters": 4207
+            },
+            {
+                "page_number": 8,
+                "characters": 4041
+            },
+            {
+                "page_number": 9,
+                "characters": 3795
+            },
+            {
+                "page_number": 10,
+                "characters": 5116
+            },
+            {
+                "page_number": 11,
+                "characters": 4857
+            },
+            {
+                "page_number": 12,
+                "characters": 4824
+            },
+            {
+                "page_number": 13,
+                "characters": 4498
+            },
+            {
+                "page_number": 14,
+                "characters": 3849
+            },
+            {
+                "page_number": 15,
+                "characters": 3592
+            },
+            {
+                "page_number": 16,
+                "characters": 3710
+            },
+            {
+                "page_number": 17,
+                "characters": 735
+            }
+        ],
+        "document_id": "DOC_002"
+    },
+    {
+        "filename": "2210_07316.pdf",
+        "title_candidate": "MTEB: Massive Text Embedding Benchmark",
+        "pages": 24,
+        "characters": 117465,
+        "sha256": "bfd15786180a6546e5bf1361fe42356a884517a6497c27ef6994f444be75e91f",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3866
+            },
+            {
+                "page_number": 2,
+                "characters": 4672
+            },
+            {
+                "page_number": 3,
+                "characters": 3454
+            },
+            {
+                "page_number": 4,
+                "characters": 11403
+            },
+            {
+                "page_number": 5,
+                "characters": 3456
+            },
+            {
+                "page_number": 6,
+                "characters": 4328
+            },
+            {
+                "page_number": 7,
+                "characters": 2918
+            },
+            {
+                "page_number": 8,
+                "characters": 4488
+            },
+            {
+                "page_number": 9,
+                "characters": 2858
+            },
+            {
+                "page_number": 10,
+                "characters": 4835
+            },
+            {
+                "page_number": 11,
+                "characters": 4923
+            },
+            {
+                "page_number": 12,
+                "characters": 5061
+            },
+            {
+                "page_number": 13,
+                "characters": 4206
+            },
+            {
+                "page_number": 14,
+                "characters": 4159
+            },
+            {
+                "page_number": 15,
+                "characters": 4628
+            },
+            {
+                "page_number": 16,
+                "characters": 3926
+            },
+            {
+                "page_number": 17,
+                "characters": 3785
+            },
+            {
+                "page_number": 18,
+                "characters": 5289
+            },
+            {
+                "page_number": 19,
+                "characters": 3737
+            },
+            {
+                "page_number": 20,
+                "characters": 5213
+            },
+            {
+                "page_number": 21,
+                "characters": 11986
+            },
+            {
+                "page_number": 22,
+                "characters": 5427
+            },
+            {
+                "page_number": 23,
+                "characters": 7315
+            },
+            {
+                "page_number": 24,
+                "characters": 1509
+            }
+        ],
+        "document_id": "DOC_003"
+    },
+    {
+        "filename": "2212_03533.pdf",
+        "title_candidate": "Text Embeddings by Weakly-Supervised",
+        "pages": 17,
+        "characters": 60051,
+        "sha256": "2963a8af050d983f287edef210a525a69b7071847978451399ccaa3ac584be70",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3313
+            },
+            {
+                "page_number": 2,
+                "characters": 4570
+            },
+            {
+                "page_number": 3,
+                "characters": 3223
+            },
+            {
+                "page_number": 4,
+                "characters": 4000
+            },
+            {
+                "page_number": 5,
+                "characters": 3841
+            },
+            {
+                "page_number": 6,
+                "characters": 3508
+            },
+            {
+                "page_number": 7,
+                "characters": 3408
+            },
+            {
+                "page_number": 8,
+                "characters": 3614
+            },
+            {
+                "page_number": 9,
+                "characters": 3789
+            },
+            {
+                "page_number": 10,
+                "characters": 4197
+            },
+            {
+                "page_number": 11,
+                "characters": 4125
+            },
+            {
+                "page_number": 12,
+                "characters": 3800
+            },
+            {
+                "page_number": 13,
+                "characters": 4327
+            },
+            {
+                "page_number": 14,
+                "characters": 3595
+            },
+            {
+                "page_number": 15,
+                "characters": 3030
+            },
+            {
+                "page_number": 16,
+                "characters": 1422
+            },
+            {
+                "page_number": 17,
+                "characters": 2273
+            }
+        ],
+        "document_id": "DOC_004"
+    },
+    {
+        "filename": "2309_07597.pdf",
+        "title_candidate": "C-Pack: Packed Resources For General Chinese Embeddings",
+        "pages": 9,
+        "characters": 57361,
+        "sha256": "a5e1d16924173006b0fbb1abf169e69231465c71ab43c03770266bb8d592d849",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4573
+            },
+            {
+                "page_number": 2,
+                "characters": 7392
+            },
+            {
+                "page_number": 3,
+                "characters": 4152
+            },
+            {
+                "page_number": 4,
+                "characters": 5926
+            },
+            {
+                "page_number": 5,
+                "characters": 6054
+            },
+            {
+                "page_number": 6,
+                "characters": 5355
+            },
+            {
+                "page_number": 7,
+                "characters": 5575
+            },
+            {
+                "page_number": 8,
+                "characters": 7508
+            },
+            {
+                "page_number": 9,
+                "characters": 10818
+            }
+        ],
+        "document_id": "DOC_005"
+    },
+    {
+        "filename": "2002_08909.pdf",
+        "title_candidate": "arXiv:2002.08909v1  [cs.CL]  10 Feb 2020",
+        "pages": 12,
+        "characters": 50194,
+        "sha256": "0ec1a7ab3de5514c6d3baa8af0322816d4ee7cd4c14b9f2c450cbc9da9e6b363",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3376
+            },
+            {
+                "page_number": 2,
+                "characters": 5530
+            },
+            {
+                "page_number": 3,
+                "characters": 4610
+            },
+            {
+                "page_number": 4,
+                "characters": 3964
+            },
+            {
+                "page_number": 5,
+                "characters": 4732
+            },
+            {
+                "page_number": 6,
+                "characters": 5157
+            },
+            {
+                "page_number": 7,
+                "characters": 4275
+            },
+            {
+                "page_number": 8,
+                "characters": 4850
+            },
+            {
+                "page_number": 9,
+                "characters": 4747
+            },
+            {
+                "page_number": 10,
+                "characters": 4054
+            },
+            {
+                "page_number": 11,
+                "characters": 3814
+            },
+            {
+                "page_number": 12,
+                "characters": 1074
+            }
+        ],
+        "document_id": "DOC_006"
+    },
+    {
+        "filename": "2004_04906.pdf",
+        "title_candidate": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "pages": 13,
+        "characters": 55995,
+        "sha256": "3e67fc1a9977715acf722d85f0b7d124b03715e975f6310a4d6c12094190912f",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4081
+            },
+            {
+                "page_number": 2,
+                "characters": 4874
+            },
+            {
+                "page_number": 3,
+                "characters": 4593
+            },
+            {
+                "page_number": 4,
+                "characters": 4423
+            },
+            {
+                "page_number": 5,
+                "characters": 3967
+            },
+            {
+                "page_number": 6,
+                "characters": 4577
+            },
+            {
+                "page_number": 7,
+                "characters": 4525
+            },
+            {
+                "page_number": 8,
+                "characters": 3989
+            },
+            {
+                "page_number": 9,
+                "characters": 4645
+            },
+            {
+                "page_number": 10,
+                "characters": 4915
+            },
+            {
+                "page_number": 11,
+                "characters": 4498
+            },
+            {
+                "page_number": 12,
+                "characters": 4200
+            },
+            {
+                "page_number": 13,
+                "characters": 2696
+            }
+        ],
+        "document_id": "DOC_007"
+    },
+    {
+        "filename": "2004_12832.pdf",
+        "title_candidate": "ColBERT: Eﬀicient and Eﬀective Passage Search via",
+        "pages": 10,
+        "characters": 61286,
+        "sha256": "2e487d9b96e3c2e5e286d843e98a066adc0442faa3a6e8ddbd1771221bf9ae14",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 5794
+            },
+            {
+                "page_number": 2,
+                "characters": 5652
+            },
+            {
+                "page_number": 3,
+                "characters": 5659
+            },
+            {
+                "page_number": 4,
+                "characters": 6383
+            },
+            {
+                "page_number": 5,
+                "characters": 6457
+            },
+            {
+                "page_number": 6,
+                "characters": 6607
+            },
+            {
+                "page_number": 7,
+                "characters": 4773
+            },
+            {
+                "page_number": 8,
+                "characters": 5628
+            },
+            {
+                "page_number": 9,
+                "characters": 5696
+            },
+            {
+                "page_number": 10,
+                "characters": 8628
+            }
+        ],
+        "document_id": "DOC_008"
+    },
+    {
+        "filename": "2104_08663.pdf",
+        "title_candidate": "BEIR: A Heterogeneous Benchmark for Zero-shot",
+        "pages": 24,
+        "characters": 94753,
+        "sha256": "1925755aeb627123d1a63c66f02e5aa2432f7e92751a02bea7c8c3b6bbb6ec33",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3377
+            },
+            {
+                "page_number": 2,
+                "characters": 5503
+            },
+            {
+                "page_number": 3,
+                "characters": 5178
+            },
+            {
+                "page_number": 4,
+                "characters": 5082
+            },
+            {
+                "page_number": 5,
+                "characters": 3956
+            },
+            {
+                "page_number": 6,
+                "characters": 4912
+            },
+            {
+                "page_number": 7,
+                "characters": 4686
+            },
+            {
+                "page_number": 8,
+                "characters": 4305
+            },
+            {
+                "page_number": 9,
+                "characters": 4368
+            },
+            {
+                "page_number": 10,
+                "characters": 3566
+            },
+            {
+                "page_number": 11,
+                "characters": 3612
+            },
+            {
+                "page_number": 12,
+                "characters": 3835
+            },
+            {
+                "page_number": 13,
+                "characters": 3489
+            },
+            {
+                "page_number": 14,
+                "characters": 4059
+            },
+            {
+                "page_number": 15,
+                "characters": 1404
+            },
+            {
+                "page_number": 16,
+                "characters": 3386
+            },
+            {
+                "page_number": 17,
+                "characters": 3863
+            },
+            {
+                "page_number": 18,
+                "characters": 4017
+            },
+            {
+                "page_number": 19,
+                "characters": 3976
+            },
+            {
+                "page_number": 20,
+                "characters": 3031
+            },
+            {
+                "page_number": 21,
+                "characters": 3587
+            },
+            {
+                "page_number": 22,
+                "characters": 2335
+            },
+            {
+                "page_number": 23,
+                "characters": 6872
+            },
+            {
+                "page_number": 24,
+                "characters": 2331
+            }
+        ],
+        "document_id": "DOC_009"
+    },
+    {
+        "filename": "2112_01488.pdf",
+        "title_candidate": "ColBERTv2:",
+        "pages": 20,
+        "characters": 86154,
+        "sha256": "46e0a2712eabf9e0b9486120356a2110f65516fa7e0d75c35e9ee3eef9ea78c0",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4148
+            },
+            {
+                "page_number": 2,
+                "characters": 4633
+            },
+            {
+                "page_number": 3,
+                "characters": 4374
+            },
+            {
+                "page_number": 4,
+                "characters": 4644
+            },
+            {
+                "page_number": 5,
+                "characters": 4664
+            },
+            {
+                "page_number": 6,
+                "characters": 4420
+            },
+            {
+                "page_number": 7,
+                "characters": 4957
+            },
+            {
+                "page_number": 8,
+                "characters": 4362
+            },
+            {
+                "page_number": 9,
+                "characters": 4512
+            },
+            {
+                "page_number": 10,
+                "characters": 4800
+            },
+            {
+                "page_number": 11,
+                "characters": 4880
+            },
+            {
+                "page_number": 12,
+                "characters": 5021
+            },
+            {
+                "page_number": 13,
+                "characters": 4981
+            },
+            {
+                "page_number": 14,
+                "characters": 5244
+            },
+            {
+                "page_number": 15,
+                "characters": 4444
+            },
+            {
+                "page_number": 16,
+                "characters": 1564
+            },
+            {
+                "page_number": 17,
+                "characters": 4035
+            },
+            {
+                "page_number": 18,
+                "characters": 4300
+            },
+            {
+                "page_number": 19,
+                "characters": 4685
+            },
+            {
+                "page_number": 20,
+                "characters": 1467
+            }
+        ],
+        "document_id": "DOC_010"
+    },
+    {
+        "filename": "1706_03762.pdf",
+        "title_candidate": "Provided proper attribution is provided, Google hereby grants permission to",
+        "pages": 15,
+        "characters": 39497,
+        "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 2857
+            },
+            {
+                "page_number": 2,
+                "characters": 4255
+            },
+            {
+                "page_number": 3,
+                "characters": 1826
+            },
+            {
+                "page_number": 4,
+                "characters": 2507
+            },
+            {
+                "page_number": 5,
+                "characters": 3192
+            },
+            {
+                "page_number": 6,
+                "characters": 3472
+            },
+            {
+                "page_number": 7,
+                "characters": 3320
+            },
+            {
+                "page_number": 8,
+                "characters": 3193
+            },
+            {
+                "page_number": 9,
+                "characters": 2972
+            },
+            {
+                "page_number": 10,
+                "characters": 3111
+            },
+            {
+                "page_number": 11,
+                "characters": 3215
+            },
+            {
+                "page_number": 12,
+                "characters": 3213
+            },
+            {
+                "page_number": 13,
+                "characters": 793
+            },
+            {
+                "page_number": 14,
+                "characters": 777
+            },
+            {
+                "page_number": 15,
+                "characters": 780
+            }
+        ],
+        "document_id": "DOC_011"
+    },
+    {
+        "filename": "1810_04805.pdf",
+        "title_candidate": "BERT: Pre-training of Deep Bidirectional Transformers for",
+        "pages": 16,
+        "characters": 64116,
+        "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3954
+            },
+            {
+                "page_number": 2,
+                "characters": 4526
+            },
+            {
+                "page_number": 3,
+                "characters": 3701
+            },
+            {
+                "page_number": 4,
+                "characters": 4848
+            },
+            {
+                "page_number": 5,
+                "characters": 3847
+            },
+            {
+                "page_number": 6,
+                "characters": 4444
+            },
+            {
+                "page_number": 7,
+                "characters": 3713
+            },
+            {
+                "page_number": 8,
+                "characters": 4476
+            },
+            {
+                "page_number": 9,
+                "characters": 4108
+            },
+            {
+                "page_number": 10,
+                "characters": 4543
+            },
+            {
+                "page_number": 11,
+                "characters": 4768
+            },
+            {
+                "page_number": 12,
+                "characters": 3895
+            },
+            {
+                "page_number": 13,
+                "characters": 3711
+            },
+            {
+                "page_number": 14,
+                "characters": 4069
+            },
+            {
+                "page_number": 15,
+                "characters": 2379
+            },
+            {
+                "page_number": 16,
+                "characters": 3119
+            }
+        ],
+        "document_id": "DOC_012"
+    },
+    {
+        "filename": "1910_10683.pdf",
+        "title_candidate": "Journal of Machine Learning Research 21 (2020) 1-67",
+        "pages": 67,
+        "characters": 206383,
+        "sha256": "ad07e47cedf437a4156419ce5d3076e08a3e59bbfd6dac7cc53df1009cdcbe7f",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 2564
+            },
+            {
+                "page_number": 2,
+                "characters": 3925
+            },
+            {
+                "page_number": 3,
+                "characters": 2763
+            },
+            {
+                "page_number": 4,
+                "characters": 3488
+            },
+            {
+                "page_number": 5,
+                "characters": 3644
+            },
+            {
+                "page_number": 6,
+                "characters": 2909
+            },
+            {
+                "page_number": 7,
+                "characters": 2706
+            },
+            {
+                "page_number": 8,
+                "characters": 3671
+            },
+            {
+                "page_number": 9,
+                "characters": 3865
+            },
+            {
+                "page_number": 10,
+                "characters": 3568
+            },
+            {
+                "page_number": 11,
+                "characters": 3096
+            },
+            {
+                "page_number": 12,
+                "characters": 3470
+            },
+            {
+                "page_number": 13,
+                "characters": 2832
+            },
+            {
+                "page_number": 14,
+                "characters": 3541
+            },
+            {
+                "page_number": 15,
+                "characters": 3387
+            },
+            {
+                "page_number": 16,
+                "characters": 2807
+            },
+            {
+                "page_number": 17,
+                "characters": 2503
+            },
+            {
+                "page_number": 18,
+                "characters": 3825
+            },
+            {
+                "page_number": 19,
+                "characters": 3008
+            },
+            {
+                "page_number": 20,
+                "characters": 3326
+            },
+            {
+                "page_number": 21,
+                "characters": 3441
+            },
+            {
+                "page_number": 22,
+                "characters": 3089
+            },
+            {
+                "page_number": 23,
+                "characters": 3156
+            },
+            {
+                "page_number": 24,
+                "characters": 2990
+            },
+            {
+                "page_number": 25,
+                "characters": 2360
+            },
+            {
+                "page_number": 26,
+                "characters": 3329
+            },
+            {
+                "page_number": 27,
+                "characters": 3250
+            },
+            {
+                "page_number": 28,
+                "characters": 2934
+            },
+            {
+                "page_number": 29,
+                "characters": 2553
+            },
+            {
+                "page_number": 30,
+                "characters": 3324
+            },
+            {
+                "page_number": 31,
+                "characters": 3741
+            },
+            {
+                "page_number": 32,
+                "characters": 3597
+            },
+            {
+                "page_number": 33,
+                "characters": 3643
+            },
+            {
+                "page_number": 34,
+                "characters": 3194
+            },
+            {
+                "page_number": 35,
+                "characters": 3375
+            },
+            {
+                "page_number": 36,
+                "characters": 3163
+            },
+            {
+                "page_number": 37,
+                "characters": 3481
+            },
+            {
+                "page_number": 38,
+                "characters": 3529
+            },
+            {
+                "page_number": 39,
+                "characters": 2531
+            },
+            {
+                "page_number": 40,
+                "characters": 3924
+            },
+            {
+                "page_number": 41,
+                "characters": 2766
+            },
+            {
+                "page_number": 42,
+                "characters": 3372
+            },
+            {
+                "page_number": 43,
+                "characters": 3489
+            },
+            {
+                "page_number": 44,
+                "characters": 1953
+            },
+            {
+                "page_number": 45,
+                "characters": 3407
+            },
+            {
+                "page_number": 46,
+                "characters": 2950
+            },
+            {
+                "page_number": 47,
+                "characters": 1512
+            },
+            {
+                "page_number": 48,
+                "characters": 1554
+            },
+            {
+                "page_number": 49,
+                "characters": 1419
+            },
+            {
+                "page_number": 50,
+                "characters": 2431
+            },
+            {
+                "page_number": 51,
+                "characters": 1806
+            },
+            {
+                "page_number": 52,
+                "characters": 3036
+            },
+            {
+                "page_number": 53,
+                "characters": 2613
+            },
+            {
+                "page_number": 54,
+                "characters": 2216
+            },
+            {
+                "page_number": 55,
+                "characters": 155
+            },
+            {
+                "page_number": 56,
+                "characters": 232
+            },
+            {
+                "page_number": 57,
+                "characters": 16037
+            },
+            {
+                "page_number": 58,
+                "characters": 2738
+            },
+            {
+                "page_number": 59,
+                "characters": 2603
+            },
+            {
+                "page_number": 60,
+                "characters": 2580
+            },
+            {
+                "page_number": 61,
+                "characters": 2470
+            },
+            {
+                "page_number": 62,
+                "characters": 2509
+            },
+            {
+                "page_number": 63,
+                "characters": 2697
+            },
+            {
+                "page_number": 64,
+                "characters": 2613
+            },
+            {
+                "page_number": 65,
+                "characters": 2798
+            },
+            {
+                "page_number": 66,
+                "characters": 2603
+            },
+            {
+                "page_number": 67,
+                "characters": 2256
+            }
+        ],
+        "document_id": "DOC_013"
+    },
+    {
+        "filename": "2005_14165.pdf",
+        "title_candidate": "Language Models are Few-Shot Learners",
+        "pages": 75,
+        "characters": 236669,
+        "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 2425
+            },
+            {
+                "page_number": 2,
+                "characters": 2340
+            },
+            {
+                "page_number": 3,
+                "characters": 3732
+            },
+            {
+                "page_number": 4,
+                "characters": 3892
+            },
+            {
+                "page_number": 5,
+                "characters": 3639
+            },
+            {
+                "page_number": 6,
+                "characters": 5370
+            },
+            {
+                "page_number": 7,
+                "characters": 2407
+            },
+            {
+                "page_number": 8,
+                "characters": 4429
+            },
+            {
+                "page_number": 9,
+                "characters": 2457
+            },
+            {
+                "page_number": 10,
+                "characters": 4850
+            },
+            {
+                "page_number": 11,
+                "characters": 2227
+            },
+            {
+                "page_number": 12,
+                "characters": 2478
+            },
+            {
+                "page_number": 13,
+                "characters": 4284
+            },
+            {
+                "page_number": 14,
+                "characters": 3514
+            },
+            {
+                "page_number": 15,
+                "characters": 1292
+            },
+            {
+                "page_number": 16,
+                "characters": 2505
+            },
+            {
+                "page_number": 17,
+                "characters": 2636
+            },
+            {
+                "page_number": 18,
+                "characters": 4450
+            },
+            {
+                "page_number": 19,
+                "characters": 1012
+            },
+            {
+                "page_number": 20,
+                "characters": 3467
+            },
+            {
+                "page_number": 21,
+                "characters": 3148
+            },
+            {
+                "page_number": 22,
+                "characters": 3137
+            },
+            {
+                "page_number": 23,
+                "characters": 3804
+            },
+            {
+                "page_number": 24,
+                "characters": 3182
+            },
+            {
+                "page_number": 25,
+                "characters": 3417
+            },
+            {
+                "page_number": 26,
+                "characters": 4719
+            },
+            {
+                "page_number": 27,
+                "characters": 1103
+            },
+            {
+                "page_number": 28,
+                "characters": 3388
+            },
+            {
+                "page_number": 29,
+                "characters": 3901
+            },
+            {
+                "page_number": 30,
+                "characters": 2788
+            },
+            {
+                "page_number": 31,
+                "characters": 3441
+            },
+            {
+                "page_number": 32,
+                "characters": 3707
+            },
+            {
+                "page_number": 33,
+                "characters": 5666
+            },
+            {
+                "page_number": 34,
+                "characters": 5453
+            },
+            {
+                "page_number": 35,
+                "characters": 4721
+            },
+            {
+                "page_number": 36,
+                "characters": 5251
+            },
+            {
+                "page_number": 37,
+                "characters": 3967
+            },
+            {
+                "page_number": 38,
+                "characters": 2235
+            },
+            {
+                "page_number": 39,
+                "characters": 5427
+            },
+            {
+                "page_number": 40,
+                "characters": 5407
+            },
+            {
+                "page_number": 41,
+                "characters": 1610
+            },
+            {
+                "page_number": 42,
+                "characters": 3108
+            },
+            {
+                "page_number": 43,
+                "characters": 4237
+            },
+            {
+                "page_number": 44,
+                "characters": 4070
+            },
+            {
+                "page_number": 45,
+                "characters": 3209
+            },
+            {
+                "page_number": 46,
+                "characters": 4152
+            },
+            {
+                "page_number": 47,
+                "characters": 2365
+            },
+            {
+                "page_number": 48,
+                "characters": 2066
+            },
+            {
+                "page_number": 49,
+                "characters": 3747
+            },
+            {
+                "page_number": 50,
+                "characters": 2749
+            },
+            {
+                "page_number": 51,
+                "characters": 2501
+            },
+            {
+                "page_number": 52,
+                "characters": 3103
+            },
+            {
+                "page_number": 53,
+                "characters": 2407
+            },
+            {
+                "page_number": 54,
+                "characters": 3626
+            },
+            {
+                "page_number": 55,
+                "characters": 2337
+            },
+            {
+                "page_number": 56,
+                "characters": 1789
+            },
+            {
+                "page_number": 57,
+                "characters": 2814
+            },
+            {
+                "page_number": 58,
+                "characters": 2612
+            },
+            {
+                "page_number": 59,
+                "characters": 2017
+            },
+            {
+                "page_number": 60,
+                "characters": 2349
+            },
+            {
+                "page_number": 61,
+                "characters": 1513
+            },
+            {
+                "page_number": 62,
+                "characters": 379
+            },
+            {
+                "page_number": 63,
+                "characters": 9428
+            },
+            {
+                "page_number": 64,
+                "characters": 133
+            },
+            {
+                "page_number": 65,
+                "characters": 112
+            },
+            {
+                "page_number": 66,
+                "characters": 212
+            },
+            {
+                "page_number": 67,
+                "characters": 103
+            },
+            {
+                "page_number": 68,
+                "characters": 3624
+            },
+            {
+                "page_number": 69,
+                "characters": 3713
+            },
+            {
+                "page_number": 70,
+                "characters": 3811
+            },
+            {
+                "page_number": 71,
+                "characters": 3819
+            },
+            {
+                "page_number": 72,
+                "characters": 3799
+            },
+            {
+                "page_number": 73,
+                "characters": 3727
+            },
+            {
+                "page_number": 74,
+                "characters": 3864
+            },
+            {
+                "page_number": 75,
+                "characters": 222
+            }
+        ],
+        "document_id": "DOC_014"
+    },
+    {
+        "filename": "2302_13971.pdf",
+        "title_candidate": "LLaMA: Open and Efﬁcient Foundation Language Models",
+        "pages": 27,
+        "characters": 87870,
+        "sha256": "2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4057
+            },
+            {
+                "page_number": 2,
+                "characters": 4301
+            },
+            {
+                "page_number": 3,
+                "characters": 3500
+            },
+            {
+                "page_number": 4,
+                "characters": 3259
+            },
+            {
+                "page_number": 5,
+                "characters": 3784
+            },
+            {
+                "page_number": 6,
+                "characters": 3930
+            },
+            {
+                "page_number": 7,
+                "characters": 3123
+            },
+            {
+                "page_number": 8,
+                "characters": 2794
+            },
+            {
+                "page_number": 9,
+                "characters": 4284
+            },
+            {
+                "page_number": 10,
+                "characters": 3994
+            },
+            {
+                "page_number": 11,
+                "characters": 4264
+            },
+            {
+                "page_number": 12,
+                "characters": 5125
+            },
+            {
+                "page_number": 13,
+                "characters": 4938
+            },
+            {
+                "page_number": 14,
+                "characters": 5069
+            },
+            {
+                "page_number": 15,
+                "characters": 4973
+            },
+            {
+                "page_number": 16,
+                "characters": 1678
+            },
+            {
+                "page_number": 17,
+                "characters": 1524
+            },
+            {
+                "page_number": 18,
+                "characters": 4203
+            },
+            {
+                "page_number": 19,
+                "characters": 2098
+            },
+            {
+                "page_number": 20,
+                "characters": 2807
+            },
+            {
+                "page_number": 21,
+                "characters": 1637
+            },
+            {
+                "page_number": 22,
+                "characters": 1639
+            },
+            {
+                "page_number": 23,
+                "characters": 1890
+            },
+            {
+                "page_number": 24,
+                "characters": 3143
+            },
+            {
+                "page_number": 25,
+                "characters": 2495
+            },
+            {
+                "page_number": 26,
+                "characters": 2671
+            },
+            {
+                "page_number": 27,
+                "characters": 664
+            }
+        ],
+        "document_id": "DOC_015"
+    },
+    {
+        "filename": "2005_11401.pdf",
+        "title_candidate": "Retrieval-Augmented Generation for",
+        "pages": 19,
+        "characters": 69077,
+        "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 2898
+            },
+            {
+                "page_number": 2,
+                "characters": 4554
+            },
+            {
+                "page_number": 3,
+                "characters": 3674
+            },
+            {
+                "page_number": 4,
+                "characters": 4224
+            },
+            {
+                "page_number": 5,
+                "characters": 4551
+            },
+            {
+                "page_number": 6,
+                "characters": 4110
+            },
+            {
+                "page_number": 7,
+                "characters": 4339
+            },
+            {
+                "page_number": 8,
+                "characters": 3159
+            },
+            {
+                "page_number": 9,
+                "characters": 4122
+            },
+            {
+                "page_number": 10,
+                "characters": 3777
+            },
+            {
+                "page_number": 11,
+                "characters": 3763
+            },
+            {
+                "page_number": 12,
+                "characters": 3985
+            },
+            {
+                "page_number": 13,
+                "characters": 4009
+            },
+            {
+                "page_number": 14,
+                "characters": 3982
+            },
+            {
+                "page_number": 15,
+                "characters": 4005
+            },
+            {
+                "page_number": 16,
+                "characters": 1137
+            },
+            {
+                "page_number": 17,
+                "characters": 2560
+            },
+            {
+                "page_number": 18,
+                "characters": 4248
+            },
+            {
+                "page_number": 19,
+                "characters": 1962
+            }
+        ],
+        "document_id": "DOC_016"
+    },
+    {
+        "filename": "2309_01431.pdf",
+        "title_candidate": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+        "pages": 9,
+        "characters": 53074,
+        "sha256": "cbabe586b43efcf21ad1801117fa959032dee5cdb9ca4f0e80ba038a762a0c97",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 5493
+            },
+            {
+                "page_number": 2,
+                "characters": 6298
+            },
+            {
+                "page_number": 3,
+                "characters": 6360
+            },
+            {
+                "page_number": 4,
+                "characters": 6778
+            },
+            {
+                "page_number": 5,
+                "characters": 5313
+            },
+            {
+                "page_number": 6,
+                "characters": 6236
+            },
+            {
+                "page_number": 7,
+                "characters": 5893
+            },
+            {
+                "page_number": 8,
+                "characters": 5655
+            },
+            {
+                "page_number": 9,
+                "characters": 5040
+            }
+        ],
+        "document_id": "DOC_017"
+    },
+    {
+        "filename": "2405_07437.pdf",
+        "title_candidate": "Evaluation of Retrieval-Augmented Generation:",
+        "pages": 21,
+        "characters": 65362,
+        "sha256": "9ec643765eb079660cad9cf2bf7dcd3371e9ab9e05b1f94573cc101fb4a25374",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 2379
+            },
+            {
+                "page_number": 2,
+                "characters": 2488
+            },
+            {
+                "page_number": 3,
+                "characters": 3217
+            },
+            {
+                "page_number": 4,
+                "characters": 3305
+            },
+            {
+                "page_number": 5,
+                "characters": 2249
+            },
+            {
+                "page_number": 6,
+                "characters": 2428
+            },
+            {
+                "page_number": 7,
+                "characters": 3407
+            },
+            {
+                "page_number": 8,
+                "characters": 2464
+            },
+            {
+                "page_number": 9,
+                "characters": 3188
+            },
+            {
+                "page_number": 10,
+                "characters": 2648
+            },
+            {
+                "page_number": 11,
+                "characters": 3280
+            },
+            {
+                "page_number": 12,
+                "characters": 3519
+            },
+            {
+                "page_number": 13,
+                "characters": 1982
+            },
+            {
+                "page_number": 14,
+                "characters": 3353
+            },
+            {
+                "page_number": 15,
+                "characters": 3635
+            },
+            {
+                "page_number": 16,
+                "characters": 3782
+            },
+            {
+                "page_number": 17,
+                "characters": 4370
+            },
+            {
+                "page_number": 18,
+                "characters": 3872
+            },
+            {
+                "page_number": 19,
+                "characters": 3757
+            },
+            {
+                "page_number": 20,
+                "characters": 3161
+            },
+            {
+                "page_number": 21,
+                "characters": 2858
+            }
+        ],
+        "document_id": "DOC_018"
+    },
+    {
+        "filename": "2407_11005.pdf",
+        "title_candidate": "RAGBench: Explainable Benchmark for",
+        "pages": 21,
+        "characters": 69803,
+        "sha256": "16aace98845b357ad8285d88e2277b4f878b44a7498817454230a114a2d71d92",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3203
+            },
+            {
+                "page_number": 2,
+                "characters": 4584
+            },
+            {
+                "page_number": 3,
+                "characters": 2890
+            },
+            {
+                "page_number": 4,
+                "characters": 3028
+            },
+            {
+                "page_number": 5,
+                "characters": 3234
+            },
+            {
+                "page_number": 6,
+                "characters": 3247
+            },
+            {
+                "page_number": 7,
+                "characters": 1720
+            },
+            {
+                "page_number": 8,
+                "characters": 3992
+            },
+            {
+                "page_number": 9,
+                "characters": 3549
+            },
+            {
+                "page_number": 10,
+                "characters": 4013
+            },
+            {
+                "page_number": 11,
+                "characters": 3798
+            },
+            {
+                "page_number": 12,
+                "characters": 4171
+            },
+            {
+                "page_number": 13,
+                "characters": 4172
+            },
+            {
+                "page_number": 14,
+                "characters": 4032
+            },
+            {
+                "page_number": 15,
+                "characters": 4277
+            },
+            {
+                "page_number": 16,
+                "characters": 1774
+            },
+            {
+                "page_number": 17,
+                "characters": 3441
+            },
+            {
+                "page_number": 18,
+                "characters": 4094
+            },
+            {
+                "page_number": 19,
+                "characters": 3424
+            },
+            {
+                "page_number": 20,
+                "characters": 1422
+            },
+            {
+                "page_number": 21,
+                "characters": 1718
+            }
+        ],
+        "document_id": "DOC_019"
+    },
+    {
+        "filename": "2408_08067.pdf",
+        "title_candidate": "RAGCHECKER: A Fine-grained Framework for",
+        "pages": 27,
+        "characters": 86350,
+        "sha256": "1034bf8f0b909895540e093f2d42d6d81f1dfae51711fcf1b0379dc834c084c2",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 3256
+            },
+            {
+                "page_number": 2,
+                "characters": 3998
+            },
+            {
+                "page_number": 3,
+                "characters": 4668
+            },
+            {
+                "page_number": 4,
+                "characters": 2212
+            },
+            {
+                "page_number": 5,
+                "characters": 4229
+            },
+            {
+                "page_number": 6,
+                "characters": 4334
+            },
+            {
+                "page_number": 7,
+                "characters": 3469
+            },
+            {
+                "page_number": 8,
+                "characters": 4532
+            },
+            {
+                "page_number": 9,
+                "characters": 4272
+            },
+            {
+                "page_number": 10,
+                "characters": 3714
+            },
+            {
+                "page_number": 11,
+                "characters": 4806
+            },
+            {
+                "page_number": 12,
+                "characters": 4184
+            },
+            {
+                "page_number": 13,
+                "characters": 1638
+            },
+            {
+                "page_number": 14,
+                "characters": 3960
+            },
+            {
+                "page_number": 15,
+                "characters": 3111
+            },
+            {
+                "page_number": 16,
+                "characters": 1818
+            },
+            {
+                "page_number": 17,
+                "characters": 2308
+            },
+            {
+                "page_number": 18,
+                "characters": 2404
+            },
+            {
+                "page_number": 19,
+                "characters": 444
+            },
+            {
+                "page_number": 20,
+                "characters": 3426
+            },
+            {
+                "page_number": 21,
+                "characters": 3189
+            },
+            {
+                "page_number": 22,
+                "characters": 3475
+            },
+            {
+                "page_number": 23,
+                "characters": 2944
+            },
+            {
+                "page_number": 24,
+                "characters": 2321
+            },
+            {
+                "page_number": 25,
+                "characters": 3088
+            },
+            {
+                "page_number": 26,
+                "characters": 3901
+            },
+            {
+                "page_number": 27,
+                "characters": 623
+            }
+        ],
+        "document_id": "DOC_020"
+    },
+    {
+        "filename": "2309_15217.pdf",
+        "title_candidate": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+        "pages": 8,
+        "characters": 31944,
+        "sha256": "6c24762a3f277fd120ed1adf34b01420ecf92f18ff6d1b5435fa0a09cb804ecb",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4201
+            },
+            {
+                "page_number": 2,
+                "characters": 4814
+            },
+            {
+                "page_number": 3,
+                "characters": 4289
+            },
+            {
+                "page_number": 4,
+                "characters": 3820
+            },
+            {
+                "page_number": 5,
+                "characters": 4028
+            },
+            {
+                "page_number": 6,
+                "characters": 5253
+            },
+            {
+                "page_number": 7,
+                "characters": 2695
+            },
+            {
+                "page_number": 8,
+                "characters": 2837
+            }
+        ],
+        "document_id": "DOC_021"
+    },
+    {
+        "filename": "2311_09476.pdf",
+        "title_candidate": "ARES: An Automated Evaluation Framework for Retrieval-Augmented",
+        "pages": 17,
+        "characters": 61975,
+        "sha256": "16f092b08cce88da551a15a978b51721199e93dc95df406089813411fa51ebec",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4171
+            },
+            {
+                "page_number": 2,
+                "characters": 4799
+            },
+            {
+                "page_number": 3,
+                "characters": 4328
+            },
+            {
+                "page_number": 4,
+                "characters": 4121
+            },
+            {
+                "page_number": 5,
+                "characters": 4788
+            },
+            {
+                "page_number": 6,
+                "characters": 4651
+            },
+            {
+                "page_number": 7,
+                "characters": 3938
+            },
+            {
+                "page_number": 8,
+                "characters": 4747
+            },
+            {
+                "page_number": 9,
+                "characters": 4732
+            },
+            {
+                "page_number": 10,
+                "characters": 5319
+            },
+            {
+                "page_number": 11,
+                "characters": 4340
+            },
+            {
+                "page_number": 12,
+                "characters": 3395
+            },
+            {
+                "page_number": 13,
+                "characters": 492
+            },
+            {
+                "page_number": 14,
+                "characters": 116
+            },
+            {
+                "page_number": 15,
+                "characters": 2167
+            },
+            {
+                "page_number": 16,
+                "characters": 3098
+            },
+            {
+                "page_number": 17,
+                "characters": 2757
+            }
+        ],
+        "document_id": "DOC_022"
+    },
+    {
+        "filename": "2401_00396.pdf",
+        "title_candidate": "RAGTruth: A Hallucination Corpus for Developing Trustworthy",
+        "pages": 16,
+        "characters": 54043,
+        "sha256": "268a06b73f7266970e0d393f8b27d74b56ac219d6ae1546da765183193a9d837",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4156
+            },
+            {
+                "page_number": 2,
+                "characters": 4558
+            },
+            {
+                "page_number": 3,
+                "characters": 4535
+            },
+            {
+                "page_number": 4,
+                "characters": 3822
+            },
+            {
+                "page_number": 5,
+                "characters": 4309
+            },
+            {
+                "page_number": 6,
+                "characters": 3771
+            },
+            {
+                "page_number": 7,
+                "characters": 4241
+            },
+            {
+                "page_number": 8,
+                "characters": 4309
+            },
+            {
+                "page_number": 9,
+                "characters": 4527
+            },
+            {
+                "page_number": 10,
+                "characters": 4807
+            },
+            {
+                "page_number": 11,
+                "characters": 3645
+            },
+            {
+                "page_number": 12,
+                "characters": 2104
+            },
+            {
+                "page_number": 13,
+                "characters": 1041
+            },
+            {
+                "page_number": 14,
+                "characters": 140
+            },
+            {
+                "page_number": 15,
+                "characters": 1083
+            },
+            {
+                "page_number": 16,
+                "characters": 2980
+            }
+        ],
+        "document_id": "DOC_023"
+    },
+    {
+        "filename": "2404_13781.pdf",
+        "title_candidate": "Evaluating Retrieval Quality in Retrieval-Augmented Generation",
+        "pages": 6,
+        "characters": 37883,
+        "sha256": "61038714c72045524d4168940f07096766139bbe5962cdc6a88d75747a15bc6d",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 6247
+            },
+            {
+                "page_number": 2,
+                "characters": 6878
+            },
+            {
+                "page_number": 3,
+                "characters": 7089
+            },
+            {
+                "page_number": 4,
+                "characters": 5639
+            },
+            {
+                "page_number": 5,
+                "characters": 11017
+            },
+            {
+                "page_number": 6,
+                "characters": 1008
+            }
+        ],
+        "document_id": "DOC_024"
+    },
+    {
+        "filename": "2504_14891.pdf",
+        "title_candidate": "Front. Comput. Sci., 2025, 0(0): 1–18",
+        "pages": 18,
+        "characters": 93253,
+        "sha256": "8d06049a175f650f5ded3d84f4c641d3ffcfe6ddeec6992b56d4665e97a278b8",
+        "is_text_extractable": true,
+        "status": "pending_metadata_review",
+        "topics": [],
+        "page_statistics": [
+            {
+                "page_number": 1,
+                "characters": 4016
+            },
+            {
+                "page_number": 2,
+                "characters": 6222
+            },
+            {
+                "page_number": 3,
+                "characters": 4966
+            },
+            {
+                "page_number": 4,
+                "characters": 4530
+            },
+            {
+                "page_number": 5,
+                "characters": 4950
+            },
+            {
+                "page_number": 6,
+                "characters": 5435
+            },
+            {
+                "page_number": 7,
+                "characters": 4728
+            },
+            {
+                "page_number": 8,
+                "characters": 5311
+            },
+            {
+                "page_number": 9,
+                "characters": 6292
+            },
+            {
+                "page_number": 10,
+                "characters": 5872
+            },
+            {
+                "page_number": 11,
+                "characters": 5157
+            },
+            {
+                "page_number": 12,
+                "characters": 4961
+            },
+            {
+                "page_number": 13,
+                "characters": 5546
+            },
+            {
+                "page_number": 14,
+                "characters": 6087
+            },
+            {
+                "page_number": 15,
+                "characters": 6210
+            },
+            {
+                "page_number": 16,
+                "characters": 6065
+            },
+            {
+                "page_number": 17,
+                "characters": 5170
+            },
+            {
+                "page_number": 18,
+                "characters": 1718
+            }
+        ],
+        "document_id": "DOC_025"
+    }
+]

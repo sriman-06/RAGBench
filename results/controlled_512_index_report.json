@@ -1,0 +1,28 @@
+{
+    "experiment": "controlled_512",
+    "source_chunk_count": 997,
+    "source_chunk_sha256": "0516bd7ce310d3d450b887ce834a26bcc6ebb9f75a7c1b0f8e1d9577cee80960",
+    "models": [
+        {
+            "model": "bge-base-en-v1.5",
+            "status": "PASS",
+            "vectors": 997,
+            "dimensions": 768,
+            "index_size_mb": 2.921,
+            "index_sha256": "a90b0d65723cae6149af7ba08a9413a9449de3cd5c59e64dbee3520a774c5136",
+            "mapping_count": 997,
+            "similarity": "inner product on L2-normalized vectors"
+        },
+        {
+            "model": "e5-base-v2",
+            "status": "PASS",
+            "vectors": 997,
+            "dimensions": 768,
+            "index_size_mb": 2.921,
+            "index_sha256": "803a449e60dab43b0ceeb253a0e7157a3d7ed1eabb7362099e86113b236d4cb7",
+            "mapping_count": 997,
+            "similarity": "inner product on L2-normalized vectors"
+        }
+    ],
+    "overall_status": "PASS"
+}

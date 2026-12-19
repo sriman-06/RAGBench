@@ -1,0 +1,44 @@
+{
+    "project": "RAGBench",
+    "phase": "Phase 5.2 - FAISS Index Validation",
+    "source_chunks": 997,
+    "models": [
+        {
+            "model": "all-MiniLM-L6-v2",
+            "status": "PASS",
+            "index_type": "IndexFlatIP",
+            "index_dimensions": 384,
+            "index_vectors": 997,
+            "mapping_rows": 997,
+            "source_chunks": 997,
+            "chunk_order_match": true,
+            "max_vector_difference": 0.0,
+            "errors": []
+        },
+        {
+            "model": "bge-base-en-v1.5",
+            "status": "PASS",
+            "index_type": "IndexFlatIP",
+            "index_dimensions": 768,
+            "index_vectors": 997,
+            "mapping_rows": 997,
+            "source_chunks": 997,
+            "chunk_order_match": true,
+            "max_vector_difference": 0.0,
+            "errors": []
+        },
+        {
+            "model": "e5-base-v2",
+            "status": "PASS",
+            "index_type": "IndexFlatIP",
+            "index_dimensions": 768,
+            "index_vectors": 997,
+            "mapping_rows": 997,
+            "source_chunks": 997,
+            "chunk_order_match": true,
+            "max_vector_difference": 0.0,
+            "errors": []
+        }
+    ],
+    "overall_status": "PASS"
+}

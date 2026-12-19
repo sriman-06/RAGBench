@@ -1,0 +1,10 @@
+{
+    "total_chunks": 997,
+    "categories": {
+        "rag": 172,
+        "information_retrieval": 167,
+        "large_language_models": 326,
+        "embedding_models": 198,
+        "rag_evaluation": 134
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "status": "PASS",
+    "tokenizer": "cl100k_base",
+    "maximum_chunk_size": 800,
+    "source_pages": 519,
+    "total_chunks": 997,
+    "unique_chunk_ids": 997,
+    "empty_chunks": 0,
+    "oversized_chunks": 0,
+    "invalid_token_counts": 0,
+    "invalid_hashes": 0,
+    "records_with_missing_fields": 0,
+    "invalid_page_references": 0,
+    "metadata_mismatches": 0,
+    "unexpected_document_ids": [],
+    "unexpected_paper_ids": [],
+    "missing_pages": 0,
+    "duplicate_chunk_ids": 0
+}

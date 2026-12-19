@@ -1,0 +1,53 @@
+{
+    "total_chunks": 997,
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "batch_size": 8,
+    "models": [
+        {
+            "status": "PASS",
+            "model_name": "all-MiniLM-L6-v2",
+            "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+            "dimensions": 384,
+            "max_sequence_length": 256,
+            "chunks_embedded": 997,
+            "batch_size": 8,
+            "generation_time_seconds": 86.39,
+            "chunks_per_second": 11.54,
+            "peak_gpu_memory_gb": 0.129,
+            "embedding_file": "D:\\RAGBench_Storage\\embeddings\\all-MiniLM-L6-v2\\embeddings.npy",
+            "metadata_file": "D:\\RAGBench_Storage\\embeddings\\all-MiniLM-L6-v2\\metadata.json",
+            "embedding_size_mb": 1.46
+        },
+        {
+            "status": "PASS",
+            "model_name": "bge-base-en-v1.5",
+            "model_id": "BAAI/bge-base-en-v1.5",
+            "dimensions": 768,
+            "max_sequence_length": 512,
+            "chunks_embedded": 997,
+            "batch_size": 8,
+            "generation_time_seconds": 141.11,
+            "chunks_per_second": 7.07,
+            "peak_gpu_memory_gb": 0.56,
+            "embedding_file": "D:\\RAGBench_Storage\\embeddings\\bge-base-en-v1.5\\embeddings.npy",
+            "metadata_file": "D:\\RAGBench_Storage\\embeddings\\bge-base-en-v1.5\\metadata.json",
+            "embedding_size_mb": 2.92
+        },
+        {
+            "status": "PASS",
+            "model_name": "e5-base-v2",
+            "model_id": "intfloat/e5-base-v2",
+            "dimensions": 768,
+            "max_sequence_length": 512,
+            "chunks_embedded": 997,
+            "batch_size": 8,
+            "generation_time_seconds": 151.9,
+            "chunks_per_second": 6.56,
+            "peak_gpu_memory_gb": 0.56,
+            "embedding_file": "D:\\RAGBench_Storage\\embeddings\\e5-base-v2\\embeddings.npy",
+            "metadata_file": "D:\\RAGBench_Storage\\embeddings\\e5-base-v2\\metadata.json",
+            "embedding_size_mb": 2.92
+        }
+    ],
+    "overall_status": "PASS"
+}

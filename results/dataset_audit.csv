@@ -1,0 +1,26 @@
+document_id,filename,category,title,pages,characters,empty_pages,file_size_bytes,hash_valid,valid_pdf,text_extractable,status
+DOC_001,1908_10084.pdf,embedding_models,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,11,44187,0,548961,True,True,True,PASS
+DOC_002,2104_08821.pdf,embedding_models,SimCSE: Simple Contrastive Learning of Sentence Embeddings,17,69046,0,1672580,True,True,True,PASS
+DOC_003,2210_07316.pdf,embedding_models,MTEB: Massive Text Embedding Benchmark,24,117442,0,769075,True,True,True,PASS
+DOC_004,2212_03533.pdf,embedding_models,Text Embeddings by Weakly-Supervised Contrastive Pre-training,17,60035,0,484956,True,True,True,PASS
+DOC_005,2309_07597.pdf,embedding_models,C-Pack: Packed Resources For General Chinese Embeddings,9,57353,0,1332241,True,True,True,PASS
+DOC_006,2002_08909.pdf,information_retrieval,REALM: Retrieval-Augmented Language Model Pre-Training,12,50183,0,419037,True,True,True,PASS
+DOC_007,2004_04906.pdf,information_retrieval,Dense Passage Retrieval for Open-Domain Question Answering,13,55983,0,383508,True,True,True,PASS
+DOC_008,2004_12832.pdf,information_retrieval,ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT,10,61277,0,4918165,True,True,True,PASS
+DOC_009,2104_08663.pdf,information_retrieval,BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models,24,94730,0,2094824,True,True,True,PASS
+DOC_010,2112_01488.pdf,information_retrieval,ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction,20,86135,0,1081592,True,True,True,PASS
+DOC_011,1706_03762.pdf,large_language_models,Attention Is All You Need,15,39483,0,2215244,True,True,True,PASS
+DOC_012,1810_04805.pdf,large_language_models,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,16,64101,0,775166,True,True,True,PASS
+DOC_013,1910_10683.pdf,large_language_models,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,67,206317,0,1190021,True,True,True,PASS
+DOC_014,2005_14165.pdf,large_language_models,Language Models are Few-Shot Learners,75,236595,0,6768044,True,True,True,PASS
+DOC_015,2302_13971.pdf,large_language_models,LLaMA: Open and Efficient Foundation Language Models,27,87844,0,726566,True,True,True,PASS
+DOC_016,2005_11401.pdf,rag,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,19,69059,0,885323,True,True,True,PASS
+DOC_017,2309_01431.pdf,rag,Benchmarking Large Language Models in Retrieval-Augmented Generation,9,53066,0,646158,True,True,True,PASS
+DOC_018,2405_07437.pdf,rag,Evaluation of Retrieval-Augmented Generation: A Survey,21,65342,0,573447,True,True,True,PASS
+DOC_019,2407_11005.pdf,rag,RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems,21,69783,0,546364,True,True,True,PASS
+DOC_020,2408_08067.pdf,rag,RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation,27,86324,0,2553412,True,True,True,PASS
+DOC_021,2309_15217.pdf,rag_evaluation,Ragas: Automated Evaluation of Retrieval Augmented Generation,8,31937,0,231984,True,True,True,PASS
+DOC_022,2311_09476.pdf,rag_evaluation,ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems,17,61959,0,786035,True,True,True,PASS
+DOC_023,2401_00396.pdf,rag_evaluation,RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models,16,54028,0,1082421,True,True,True,PASS
+DOC_024,2404_13781.pdf,rag_evaluation,Evaluating Retrieval Quality in Retrieval-Augmented Generation,6,37878,0,750644,True,True,True,PASS
+DOC_025,2504_14891.pdf,rag_evaluation,Retrieval Augmented Generation Evaluation in the Era of Large Language Models: A Comprehensive Survey,18,93236,0,6488146,True,True,True,PASS

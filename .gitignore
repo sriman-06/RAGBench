@@ -1,0 +1,63 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model and embedding artifacts
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.npy
+*.faiss
+*.index
+
+# Downloaded research papers and extracted content
+data/documents/
+data/processed/
+
+# Intermediate benchmark annotation material
+data/evaluation/*review*
+data/evaluation/*annotation_chunks*
+data/evaluation/*worksheet*
+data/evaluation/*catalog*
+data/evaluation/*backup*
+data/evaluation/*source_chunks*
+data/evaluation/paper_level_index.json
+data/evaluation/rag_question_candidates.txt
+data/evaluation/rag_source_review.txt
+
+# Internal research review files
+rag_eval_*.txt
+
+# Detailed retrieval outputs
+results/retrieval/
+results/evaluation/*_per_query_*.csv
+results/evaluation/*evaluation_*.json
+
+# Temporary files
+*.tmp
+*.log
+
+# Detailed evaluation outputs at any nesting level
+results/evaluation/**/controlled_*_evaluation_*.json
+results/evaluation/**/*_per_query_*.csv

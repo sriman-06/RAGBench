@@ -1,0 +1,46 @@
+{
+    "total_source_chunks": 997,
+    "models_tested": 3,
+    "overall_status": "PASS",
+    "models": [
+        {
+            "model": "all-MiniLM-L6-v2",
+            "status": "PASS",
+            "shape": [
+                997,
+                384
+            ],
+            "dtype": "float32",
+            "chunk_count": 997,
+            "dimensions": 384,
+            "file_size_mb": 1.461,
+            "errors": []
+        },
+        {
+            "model": "bge-base-en-v1.5",
+            "status": "PASS",
+            "shape": [
+                997,
+                768
+            ],
+            "dtype": "float32",
+            "chunk_count": 997,
+            "dimensions": 768,
+            "file_size_mb": 2.921,
+            "errors": []
+        },
+        {
+            "model": "e5-base-v2",
+            "status": "PASS",
+            "shape": [
+                997,
+                768
+            ],
+            "dtype": "float32",
+            "chunk_count": 997,
+            "dimensions": 768,
+            "file_size_mb": 2.921,
+            "errors": []
+        }
+    ]
+}

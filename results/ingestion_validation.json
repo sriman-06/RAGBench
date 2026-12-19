@@ -1,0 +1,16 @@
+{
+    "total_pages": 519,
+    "expected_documents": 25,
+    "represented_documents": 25,
+    "represented_papers": 25,
+    "empty_text_pages": 0,
+    "invalid_page_numbers": 0,
+    "records_with_missing_fields": 0,
+    "duplicate_page_pairs": 0,
+    "missing_document_ids": [],
+    "unexpected_document_ids": [],
+    "missing_papers": [],
+    "unexpected_papers": [],
+    "errors": [],
+    "status": "PASS"
+}

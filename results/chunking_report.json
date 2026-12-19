@@ -1,0 +1,14 @@
+{
+    "status": "GENERATED",
+    "tokenizer": "cl100k_base",
+    "chunk_size_limit": 800,
+    "target_overlap": 150,
+    "total_pages": 519,
+    "total_chunks": 997,
+    "total_tokens": 630979,
+    "average_tokens_per_chunk": 632.88,
+    "minimum_chunk_tokens": 27,
+    "maximum_chunk_tokens": 800,
+    "average_overlap_tokens": 149.85,
+    "empty_pages": 0
+}

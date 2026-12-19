@@ -1,0 +1,58 @@
+{
+    "project": "RAGBench",
+    "phase": "Phase 5.1 - Dense Retrieval Indexing",
+    "source_chunk_count": 997,
+    "similarity_metric": "cosine_similarity",
+    "index_type": "IndexFlatIP",
+    "successful_models": 3,
+    "failed_models": 0,
+    "models": [
+        {
+            "model": "all-MiniLM-L6-v2",
+            "index_type": "IndexFlatIP",
+            "similarity_metric": "cosine_similarity",
+            "normalization": "L2",
+            "dimensions": 384,
+            "chunk_count": 997,
+            "index_rows": 997,
+            "chunk_order_verified": true,
+            "index_file": "D:\\RAGBench_Storage\\embeddings\\all-MiniLM-L6-v2\\index.faiss",
+            "mapping_file": "D:\\RAGBench_Storage\\embeddings\\all-MiniLM-L6-v2\\chunk_mapping.jsonl",
+            "embedding_sha256": "2fc8ada656e0b0cbed5cfbc4eaf6eb0b7878d68603e7d01bd3101317e6fee804",
+            "index_build_time_seconds": 0.0409,
+            "status": "PASS"
+        },
+        {
+            "model": "bge-base-en-v1.5",
+            "index_type": "IndexFlatIP",
+            "similarity_metric": "cosine_similarity",
+            "normalization": "L2",
+            "dimensions": 768,
+            "chunk_count": 997,
+            "index_rows": 997,
+            "chunk_order_verified": true,
+            "index_file": "D:\\RAGBench_Storage\\embeddings\\bge-base-en-v1.5\\index.faiss",
+            "mapping_file": "D:\\RAGBench_Storage\\embeddings\\bge-base-en-v1.5\\chunk_mapping.jsonl",
+            "embedding_sha256": "ea734c5cd39dcc6ffecb391ab74e2433c4c3ec810f24512028117c4898130f77",
+            "index_build_time_seconds": 0.0417,
+            "status": "PASS"
+        },
+        {
+            "model": "e5-base-v2",
+            "index_type": "IndexFlatIP",
+            "similarity_metric": "cosine_similarity",
+            "normalization": "L2",
+            "dimensions": 768,
+            "chunk_count": 997,
+            "index_rows": 997,
+            "chunk_order_verified": true,
+            "index_file": "D:\\RAGBench_Storage\\embeddings\\e5-base-v2\\index.faiss",
+            "mapping_file": "D:\\RAGBench_Storage\\embeddings\\e5-base-v2\\chunk_mapping.jsonl",
+            "embedding_sha256": "28d39f08deb5ecfc58440d8211f2d11463e9ac27f449596b36c115d81d178da2",
+            "index_build_time_seconds": 0.0422,
+            "status": "PASS"
+        }
+    ],
+    "failures": [],
+    "overall_status": "PASS"
+}

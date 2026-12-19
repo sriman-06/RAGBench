@@ -1,0 +1,40 @@
+{
+    "experiment": "RAGBench controlled 256-token FAISS indexing",
+    "source_chunk_count": 997,
+    "source_chunk_sha256": "0516bd7ce310d3d450b887ce834a26bcc6ebb9f75a7c1b0f8e1d9577cee80960",
+    "index_type": "IndexFlatIP",
+    "similarity_metric": "cosine_similarity",
+    "models": [
+        {
+            "status": "PASS",
+            "model": "all-MiniLM-L6-v2",
+            "vectors": 997,
+            "dimensions": 384,
+            "index_size_mb": 1.46,
+            "build_time_seconds": 0.0382,
+            "index_path": "D:\\RAGBench_Storage\\embeddings\\controlled_256\\all-MiniLM-L6-v2\\index.faiss",
+            "mapping_path": "D:\\RAGBench_Storage\\embeddings\\controlled_256\\all-MiniLM-L6-v2\\chunk_mapping.jsonl"
+        },
+        {
+            "status": "PASS",
+            "model": "bge-base-en-v1.5",
+            "vectors": 997,
+            "dimensions": 768,
+            "index_size_mb": 2.921,
+            "build_time_seconds": 0.0371,
+            "index_path": "D:\\RAGBench_Storage\\embeddings\\controlled_256\\bge-base-en-v1.5\\index.faiss",
+            "mapping_path": "D:\\RAGBench_Storage\\embeddings\\controlled_256\\bge-base-en-v1.5\\chunk_mapping.jsonl"
+        },
+        {
+            "status": "PASS",
+            "model": "e5-base-v2",
+            "vectors": 997,
+            "dimensions": 768,
+            "index_size_mb": 2.921,
+            "build_time_seconds": 0.036,
+            "index_path": "D:\\RAGBench_Storage\\embeddings\\controlled_256\\e5-base-v2\\index.faiss",
+            "mapping_path": "D:\\RAGBench_Storage\\embeddings\\controlled_256\\e5-base-v2\\chunk_mapping.jsonl"
+        }
+    ],
+    "overall_status": "PASS"
+}
